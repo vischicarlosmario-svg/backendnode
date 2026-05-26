@@ -8,3 +8,5 @@ router.route("/test").get((req, res)=>{
     //res=responder  sed=mensaje desde el controlado
     res.send("desde el controlador")
 })
+
+export default router;
