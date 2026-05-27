@@ -1,12 +1,9 @@
-import {  Router } from "express";
+import { Router } from "express";
+import { prueba } from "../Controllers/producto.controllers.js";
 
 const router = Router();
 
 //ruta de prueba=> carpeta TEST=>hacemos la peticion GET=> requerir, responder=> funcion flecha
-router.route("/test").get((req, res)=>{
-    console.log("prueba desde elcontrolador")
-    //res=responder  sed=mensaje desde el controlado
-    res.send("desde el controlador")
-})
+router.route("/test").get(prueba)
 
 export default router;
