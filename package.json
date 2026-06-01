@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node index",
-    "dev": "node --env-file .env --watch index"
+    "dev": "node --env-file .env --watch index.js"
   },
   "keywords": [
     "module",
@@ -17,6 +17,7 @@
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.2.1",
+    "mongoose": "^9.6.3",
     "morgan": "^1.10.1"
   }
 }

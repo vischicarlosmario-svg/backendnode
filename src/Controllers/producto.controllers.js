@@ -3,7 +3,3 @@ export const prueba = (req, res) => {
     //res=responder  sed=mensaje desde el controlado
     res.send("desde el controlador")
 }
-
-export const obtener = (req, res) => {
-
-}
