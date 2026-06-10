@@ -1,6 +1,6 @@
 import mongoose, { Schema } from "mongoose";
 
-const productoEsquema = new Schema({
+const productoShema = new Schema({
     nombreProducto: {
         type: String,
         minLength: 2,
@@ -34,8 +34,12 @@ const productoEsquema = new Schema({
     },
     imagen: {
         type: String,
-        require: true
-
+        require: true,
+        validate: {
+            validator: (valor) => {
+                return /^https?:\/\/[^\s]:(png|jpg|jpeg|gif|bmp|webb|svg)$/
+            }
+        }
     }
 },
     {
@@ -43,6 +47,6 @@ const productoEsquema = new Schema({
     }
 )
 
-const Producto = mongoose.model("producto", productoEsquema);
+const Producto = mongoose.model("producto", productoShema);
 
 export default Producto;

@@ -8,6 +8,8 @@ server.app.use("/api", router)
 
 //escuche al puerto en cuestion
 server.listen();
+
+
 // vischicarlosmario_db_user
-// qOyfqJZPnBFpnOCw
-// mongodb+srv://vischicarlosmario_db_user:qOyfqJZPnBFpnOCw@clustervischi.tmfnqsw.mongodb.net/
+// qOyfqJZnBFpnOCw
+// mongodb+srv://vischicarlosmario_db_user:qOyfqJZnBFpnOCw@clustervischi.tmfnqsw.mongodb.net/CarlosDB

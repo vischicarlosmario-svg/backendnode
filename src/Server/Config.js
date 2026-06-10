@@ -25,7 +25,7 @@ export default class Server {
         //morgan nos ayuda con los datos extra en la terminal(para programadores)
         this.app.use(morgan("dev"));
 
-        const __dirname = dirname(fileURLtoPath(import.meta.url));
+        const __dirname = dirname(fileURLToPath(import.meta.url));
         console.log(__dirname);
 
         //hacemos del archivo estatico
@@ -34,6 +34,6 @@ export default class Server {
     }
     //metodo para escuchar el puerto 3000 o 3001
     listen() {
-        this.app.listen(this.port, () => console.info('el servidor se esta ejecutndo en http://localhost: ${this.port}'))
+        this.app.listen(this.port, () => console.info(`el servidor se esta ejecutndo en http://localhost: ${this.port}`));
     }
 }
